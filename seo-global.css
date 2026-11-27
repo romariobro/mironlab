@@ -1,0 +1,11 @@
+.language-switch a { padding:8px 3px; color:#b9cddd; font-size:.875rem; font-weight:700; letter-spacing:.13em; text-decoration:none; }
+.language-switch a:hover,.language-switch a[aria-current="page"] { color:var(--accent,#55c7ff); }
+.language-switch a:focus-visible { outline:2px solid #55c7ff; outline-offset:4px; }
+.sitemap-layout { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; padding:45px 0 70px; }
+.sitemap-layout h2 { font-size:1.6rem; letter-spacing:-.02em; margin-bottom:24px; }
+.sitemap-layout ul { list-style:none; padding:0; margin:0; }
+.sitemap-layout li { border-bottom:1px solid var(--line); }
+.sitemap-layout a { display:block; padding:15px 0; font-size:1rem; line-height:1.6; color:var(--muted); text-decoration:none; }
+.sitemap-layout a:hover { color:var(--accent); }
+.sitemap-footer-link { font-size:.875rem; text-underline-offset:4px; }
+@media(max-width:640px){.sitemap-layout { grid-template-columns:1fr; gap:35px; }}
