@@ -1,0 +1,56 @@
+.seo-page { background:#071523; }
+.seo-page .seo-hero { padding:64px 0 56px; }
+.seo-page .seo-breadcrumb { font-size:.875rem; color:#9bb8ce; text-underline-offset:4px; }
+.seo-page .seo-hero h1 { max-width:900px; margin:32px 0 24px; font-size:clamp(2.5rem,5.8vw,5rem); line-height:1.08; letter-spacing:-.045em; text-transform:none; text-shadow:none; }
+.seo-page .seo-lead { max-width:700px; font-size:1.125rem; color:var(--muted); line-height:1.7; margin:0 0 30px; }
+.seo-page .seo-hero-actions { display:flex; flex-wrap:wrap; align-items:center; gap:22px; }
+.seo-page .seo-button { display:inline-flex; align-items:center; justify-content:center; padding:16px 22px; min-height:52px; background:#b9e4ff; border-radius:5px; color:#092036; text-decoration:none; font-size:1rem; font-weight:600; }
+.seo-page .seo-button:hover { background:white; }
+.seo-page .seo-text-link { color:#b6d8ee; font-size:1rem; text-underline-offset:5px; }
+.seo-page .seo-intro-note { margin:28px 0 0; max-width:740px; color:#8fa8bc; font-size:.875rem; line-height:1.65; }
+.seo-page .seo-index { border-top:1px solid var(--line); padding:30px 0 44px; scroll-margin-top:110px; }
+.seo-page .seo-index h2 { font-size:1.25rem; font-weight:500; margin:0 0 20px; letter-spacing:-.02em; }
+.seo-page .seo-index-links { display:flex; flex-wrap:wrap; gap:10px; }
+.seo-page .seo-index-links a { border:1px solid var(--line); padding:12px 16px; border-radius:6px; color:#b9d3e5; font-size:.875rem; text-decoration:none; }
+.seo-page .seo-index-links a:hover { background:#153149; }
+.seo-page .seo-group { padding:60px 0; border-top:1px solid var(--line); scroll-margin-top:88px; }
+.seo-page .seo-group:nth-of-type(even) { background:#091a2a; }
+.seo-page .seo-group-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.7fr); gap:clamp(32px,6vw,80px); align-items:start; }
+.seo-page .seo-group h2 { font-size:clamp(1.8rem,3vw,2.65rem); line-height:1.2; font-weight:500; letter-spacing:-.035em; margin:0; }
+.seo-page .seo-group-lead { font-size:1rem; color:var(--muted); line-height:1.7; margin:22px 0; }
+.seo-page .seo-cycle { padding:18px 0 0; border-top:1px solid var(--line); color:#92b1c9; font-size:.875rem; line-height:1.7; }
+.seo-page .seo-cycle strong { display:block; color:#c2d7e6; font-weight:500; margin-bottom:8px; }
+.seo-page .seo-work { border:1px solid var(--line); border-radius:8px; background:#0c2134; margin-bottom:10px; overflow:hidden; }
+.seo-page .seo-work:last-child { margin-bottom:0; }
+.seo-page summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:22px 24px; font-size:1rem; line-height:1.5; color:#edf5fb; }
+.seo-page summary::-webkit-details-marker { display:none; }
+.seo-page summary::after { content:'+'; flex-shrink:0; color:#8bcdf5; font-size:1.45rem; font-weight:400; }
+.seo-page details[open] summary::after { content:'−'; }
+.seo-page summary:hover { background:#112b42; }
+.seo-page summary:focus-visible { outline:2px solid var(--accent); outline-offset:-4px; }
+.seo-page .seo-notes { padding:0 24px 24px; color:#b2c9da; font-size:1rem; line-height:1.75; }
+.seo-page .seo-notes p { margin:0; white-space:pre-line; }
+.seo-page .seo-notes ul { margin:0; padding-left:19px; }
+.seo-page .seo-notes li { padding-left:3px; margin:0 0 8px; }
+.seo-page .seo-notes li:last-child { margin-bottom:0; }
+.seo-page .seo-contact { padding:64px 0; border-top:1px solid var(--line); }
+.seo-page .seo-contact-inner { display:grid; grid-template-columns:1.3fr 1fr; align-items:center; gap:40px; }
+.seo-page .seo-contact h2 { font-size:clamp(2rem,3.8vw,3.2rem); line-height:1.15; letter-spacing:-.04em; margin:0 0 18px; }
+.seo-page .seo-contact p { font-size:1rem; color:var(--muted); line-height:1.7; max-width:560px; }
+.seo-page .seo-direct { display:flex; flex-direction:column; align-items:start; gap:22px; }
+.seo-page .seo-direct a { font-size:clamp(1.1rem,2.2vw,1.7rem); color:#b8e2ff; text-decoration:none; }
+.seo-page .seo-related { font-size:1rem; color:#abc8dc; padding-top:30px; }
+.seo-page .seo-related a { text-underline-offset:5px; }
+@media (max-width:800px) {
+  .seo-page .seo-hero { padding:42px 0; }
+  .seo-page .seo-hero h1 { font-size:clamp(2.1rem,8.5vw,3.5rem); margin-top:25px; }
+  .seo-page .seo-lead { font-size:1rem; }
+  .seo-page .seo-group { padding:40px 0; scroll-margin-top:76px; }
+  .seo-page .seo-group-grid { grid-template-columns:1fr; gap:24px; }
+  .seo-page .seo-group h2 { font-size:1.9rem; }
+  .seo-page .seo-group-lead { margin:16px 0; }
+  .seo-page summary { padding:18px; }
+  .seo-page .seo-notes { padding:0 18px 20px; }
+  .seo-page .seo-contact-inner { grid-template-columns:1fr; gap:24px; }
+  .seo-page .seo-contact { padding:42px 0; }
+}

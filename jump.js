@@ -30,6 +30,16 @@ function setLanguage(language) {
     ? (document.body.classList.contains("projects-page") ? "Проекты — MironLab" : "Miron Lab — Product & Operations")
     : (document.body.classList.contains("projects-page") ? "Projects — MironLab" : "Miron Lab — Product & Operations");
 
+  if (document.body.classList.contains("home-page")) {
+    document.title = lang === "ru"
+      ? "MironLab — разработка и продвижение ИТ-проектов"
+      : "MironLab — IT development and digital marketing";
+    const description = document.querySelector('meta[name="description"]');
+    if (description) description.content = lang === "ru"
+      ? "Разработка сайтов, лендингов, приложений и ИИ-агентов. Продвижение цифровых продуктов. Роман Мироничев — MironLab."
+      : "Websites, landing pages, apps and AI agents. Digital product growth. Roman Mironichev — MironLab.";
+  }
+
   document.querySelectorAll("[data-ru][data-en]").forEach((element) => {
     element.textContent = element.dataset[lang];
   });

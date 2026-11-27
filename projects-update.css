@@ -1,0 +1,23 @@
+.projects-page .project-tabs { display:flex; flex-wrap:wrap; gap:12px; margin:28px 0 10px; }
+.project-tabs a { padding:12px 18px; border:1px solid var(--line); border-radius:5px; font-size:1rem; text-decoration:none; }
+.project-tabs a:hover { background:#14334b; }
+.projects-page .portfolio-group-title { font-size:1.35rem; letter-spacing:0; font-weight:500; color:#a8c9df; margin:0 0 24px; }
+.metric-list .metric-contact { padding:0; }
+.metric-contact a { display:flex; flex:1; flex-direction:column; justify-content:center; min-height:94px; padding:18px; color:#8bd5ff; text-decoration:none; }
+.metric-contact a:hover { background:#17334c; }
+.metric-contact b { font-size:1rem; font-weight:500; line-height:1.4; }
+.projects-page .personal-projects { padding:70px 0; border-top:1px solid var(--line); scroll-margin-top:30px; }
+.personal-heading { display:flex; align-items:center; justify-content:space-between; gap:24px; margin-bottom:32px; }
+.personal-heading h2 { font-size:clamp(2rem,4vw,3rem); letter-spacing:-.035em; }
+.personal-heading a { color:#a2cde8; font-size:1rem; text-underline-offset:5px; }
+.pet-previews { display:grid; gap:12px; }
+.pet-preview { display:grid; grid-template-columns:1fr 2fr auto; align-items:center; gap:30px; padding:28px; background:#0b2135; border:1px solid var(--line); border-radius:10px; text-decoration:none; }
+.pet-preview:hover { background:#12304a; }
+.pet-preview h3 { margin:0; font-size:1.5rem; font-weight:500; }
+.pet-preview p { margin:0; font-size:1rem; line-height:1.6; color:var(--muted); }
+.pet-preview .pet-action { color:#9fcee9; font-size:.875rem; }
+@media(max-width:640px) {
+  .personal-heading { align-items:start; flex-direction:column; gap:16px; }
+  .pet-preview { grid-template-columns:1fr; gap:12px; padding:22px; }
+  .projects-page .personal-projects { padding:48px 0; }
+}
