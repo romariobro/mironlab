@@ -82,3 +82,18 @@
  .home-page .hero-actions { margin-top:30px; gap:10px; }
  .home-page .hero .button { min-height:50px; padding:0 14px; }
 }
+
+/* Reference spacing: a 98px header plus the remaining viewport hero. */
+.home-page .hero-inner.shell { width:min(1820px,calc(100% - 96px)); min-height:100svh; padding:150px 0 96px; }
+.home-page .hero .button { min-width:222px; font-size:.8rem; letter-spacing:.13em; font-weight:500; }
+.home-page .hero .button-primary { min-width:205px; }
+@media(max-width:1150px) {
+ .home-page .hero-inner.shell { width:calc(100% - 48px); }
+ .home-page .hero .button { min-width:190px; }
+}
+@media(max-width:800px) {
+ .home-page .hero-inner.shell { width:calc(100% - 34px); padding:336px 0 38px; }
+ .home-page .hero-actions { width:100%; }
+ .home-page .hero .button { flex:1 1 145px; min-width:0; font-size:.66rem; }
+ .home-page .hero .button-primary { flex-basis:100%; }
+}
