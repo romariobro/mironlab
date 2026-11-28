@@ -49,3 +49,36 @@
 .home-page .home-offer p:not(.eyebrow) { max-width:660px; color:var(--muted); font-size:1.15rem; line-height:1.7; margin:24px 0 30px; }
 .home-page .home-offer .eyebrow { color:#9dc4df; margin-bottom:20px; }
 .home-page .delivery-link { margin-top:30px; line-height:1.7; color:#9dc4df; }
+
+/* Hero composition matched to the portfolio reference. */
+.home-page .hero { background:radial-gradient(circle at 80% 47%,rgba(0,82,61,.12),transparent 30%),#030405; }
+.home-page .hero-inner { padding:150px 0 96px; }
+.home-page .hero-copy { width:57%; }
+.home-page .hero h1 { font-size:clamp(4rem,6.2vw,7.1rem); line-height:.96; letter-spacing:.035em; font-weight:600; }
+.home-page .hero h1 span + span { margin-top:15px; }
+.home-page .hero-eyebrow { color:#9a9b9b; margin-bottom:44px; }
+.home-page .hero-rule { margin:60px 0 0; background:#aaa; }
+.home-page .hero-actions { margin-top:58px; gap:20px; }
+.home-page .hero .button { min-height:60px; padding:0 30px; border-color:#8c8c8c; border-radius:3px; }
+.home-page .hero .button-primary { background:#fff; color:#080808; border-color:#fff; }
+.home-page .portrait-zone { top:70px; right:-1%; width:59%; }
+.home-page .portrait-zone img { object-fit:cover; object-position:center 17%; filter:contrast(1.04) saturate(.98); }
+.home-page .portrait-zone::after { background:linear-gradient(90deg,#030405 0%,rgba(3,4,5,.68) 9%,transparent 35%),linear-gradient(0deg,rgba(3,4,5,.56),transparent 24%); }
+@media(max-width:1150px) {
+ .home-page .portrait-zone { right:-10%; width:67%; }
+ .home-page .hero-copy { width:62%; }
+ .home-page .hero h1 { font-size:clamp(3.5rem,7vw,5.5rem); }
+}
+@media(max-width:800px) {
+ .home-page .portrait-zone { top:76px; right:-28%; width:120%; height:60vh; bottom:auto; opacity:.86; }
+ .home-page .portrait-zone img { object-position:72% 12%; }
+ .home-page .portrait-zone::after { background:linear-gradient(90deg,#030405 0%,rgba(3,4,5,.28) 40%,transparent),linear-gradient(0deg,#030405 0%,transparent 48%); }
+ .home-page .hero-inner { align-items:flex-end; padding:320px 0 38px; }
+ .home-page .hero-copy { width:100%; }
+ .home-page .hero h1 { font-size:clamp(2.9rem,14vw,5rem); line-height:.95; letter-spacing:.01em; }
+ .home-page .hero h1 span + span { margin-top:6px; }
+ .home-page .hero-eyebrow { margin-bottom:18px; }
+ .home-page .hero-rule { margin:25px 0 0; width:72px; }
+ .home-page .hero-actions { margin-top:30px; gap:10px; }
+ .home-page .hero .button { min-height:50px; padding:0 14px; }
+}
