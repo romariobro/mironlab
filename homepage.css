@@ -43,3 +43,9 @@
 @media (prefers-reduced-motion:reduce) {
   .home-page .quick-link,.home-page .home-service { transition:none; }
 }
+
+/* Focused introduction and project proof below the original hero. */
+.home-page .home-offer h2 { max-width:900px; font-size:clamp(2.2rem,5vw,4.6rem); }
+.home-page .home-offer p:not(.eyebrow) { max-width:660px; color:var(--muted); font-size:1.15rem; line-height:1.7; margin:24px 0 30px; }
+.home-page .home-offer .eyebrow { color:#9dc4df; margin-bottom:20px; }
+.home-page .delivery-link { margin-top:30px; line-height:1.7; color:#9dc4df; }
