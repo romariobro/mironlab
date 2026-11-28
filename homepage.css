@@ -97,3 +97,9 @@
  .home-page .hero .button { flex:1 1 145px; min-width:0; font-size:.66rem; }
  .home-page .hero .button-primary { flex-basis:100%; }
 }
+
+/* Reduce the portrait by 30% while retaining its layout anchor. */
+.home-page .portrait-zone img { transform:scale(.7); transform-origin:center bottom; }
+@media(max-width:800px) {
+ .home-page .portrait-zone img { transform-origin:center top; }
+}
